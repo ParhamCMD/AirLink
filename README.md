@@ -1,4 +1,4 @@
-# AirLink 🛸
+# AirLink 🌍
 
 ### Instant wireless file transfer between devices on the same Wi-Fi
 
