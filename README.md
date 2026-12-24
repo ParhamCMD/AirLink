@@ -18,7 +18,7 @@ Don't want to install Python? Download the prebuilt Windows executable from GitH
 
 **Current release:** `AirLink-v1.0.0.exe`
 
-[**Download from GitHub Releases →**](https://github.com/ParhamCMD/AirLink)
+[**Download from GitHub Releases →**](https://github.com/ParhamCMD/AirLink/releases/tag/v1.0.0)
 
 After downloading:
 
